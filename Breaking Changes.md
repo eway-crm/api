@@ -1,5 +1,9 @@
 # Breaking Changes
 
+## 10.2
+
+Procedure `eWaySP_SendMailPlain` raises error when legacy `@async` parameter is provided, you should remove it from the procedure calls.
+
 ## 10.1
 
 Procedure `eWaySP_SendMail` raises error when legacy `@format` parameter is provided, you should remove it from the procedure calls.
